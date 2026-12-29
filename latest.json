@@ -1,14 +1,14 @@
 {
   "name": "DIALCNDY",
   "description": "Sugar Rush Hour: a candy matching game in RIPscrip and ANSI for",
-  "version": "0.1.0",
-  "tag": "DIALCNDY-v0.1.0",
+  "version": "0.2.0",
+  "tag": "DIALCNDY-v0.2.0",
   "published": "2026-12-28",
-  "setup": "https://github.com/Dialsoft/dialcndy-releases/releases/download/DIALCNDY-v0.1.0/DIALCNDY-v0.1.0-Setup.exe",
-  "setup_size": 359056,
-  "zip": "https://github.com/Dialsoft/dialcndy-releases/releases/download/DIALCNDY-v0.1.0/DIALCNDY-v0.1.0.zip",
-  "zip_size": 87848,
-  "release": "https://github.com/Dialsoft/dialcndy-releases/releases/tag/DIALCNDY-v0.1.0",
+  "setup": "https://github.com/Dialsoft/dialcndy-releases/releases/download/DIALCNDY-v0.2.0/DIALCNDY-v0.2.0-Setup.exe",
+  "setup_size": 369907,
+  "zip": "https://github.com/Dialsoft/dialcndy-releases/releases/download/DIALCNDY-v0.2.0/DIALCNDY-v0.2.0.zip",
+  "zip_size": 100678,
+  "release": "https://github.com/Dialsoft/dialcndy-releases/releases/tag/DIALCNDY-v0.2.0",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialcndy-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialcndy-releases/main/INSTALL.TXT"
 }
