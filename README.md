@@ -5,7 +5,7 @@ Sugar Rush Hour: a candy matching game in RIPscrip and ANSI for The Major BBS v1
 A module for The Major BBS / Worldgroup **v10**, by Marc (Dialsoft) and Claude (Anthropic AI).
 Every file it installs is prefixed `DIALCNDY`; the installer works only inside your BBS folder (default `C:\BBSV10`) and comes with an uninstaller.
 
-> **Test build.** It has not run on a live board yet: use a test board, or back up the BBS folder first.
+> **Test build.** Please use a test board, or back up the BBS folder first.
 
 ![Board](board.png)
 

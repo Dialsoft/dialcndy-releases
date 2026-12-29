@@ -1,4 +1,4 @@
-DIALCNDY  Sugar Rush Hour for The Major BBS v10             Install Guide v0.1.0
+DIALCNDY  Sugar Rush Hour for The Major BBS v10             Install Guide v0.2.0
 ==============================================================================
 
 A candy matching game in RIPscrip and ANSI.  TEST BUILD: please use it on a
@@ -12,7 +12,7 @@ WHAT YOU NEED
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALCNDY-v0.1.0-Setup.exe.
+2. Double-click DIALCNDY-v0.2.0-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.
@@ -20,7 +20,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALCNDY-v0.1.0.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALCNDY-v0.2.0.zip into C:\BBSV10, keeping folders.
 3. Add the game to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -37,6 +37,12 @@ Callers whose BBS language ends in /RIP get RIPscrip at once.  Everybody
 else's terminal is asked and has 1.5 seconds to answer.  If the guess is
 wrong, press G on the title screen.
 
+MUSIC AND SOUND
+N, or the SOUND button, switches between everything, effects only and off.
+The game asks ANSI terminals what they can play; DialComm and SyncTERM play
+everything.  In RIPscrip it uses ANSI music, which DialComm plays if ANSI
+Music is turned on in its options.
+
 SYSOP SETTINGS
 S on the title screen, or the SYSOP SETTINGS button.  Moves, colors, goals and
 speeds change at once, for everybody, also in running games.
@@ -51,7 +57,7 @@ FILES
 In C:\BBSV10:            DIALCNDY.DLL, DIALCNDY.MDF, DIALCNDY.MSG
 In C:\BBSV10\DIALCNDY:   DIALCNDY.TXT (this guide), DIALCNDY.RLN (release
                          notes), DIALCNDY.SCO (top scores), DIALCNDY.CFG
-                         (settings)
+                         (settings), DIALCNDY.SND (callers' sound choices)
 
 REMOVE IT
 Take the page out of the Menu Tree, shut the BBS down, then uninstall it in
