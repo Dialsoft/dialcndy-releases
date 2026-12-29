@@ -1,0 +1,58 @@
+DIALCNDY  Sugar Rush Hour for The Major BBS v10             Install Guide v0.1.0
+==============================================================================
+
+A candy matching game in RIPscrip and ANSI.  TEST BUILD: please use it on a
+test board, or back up the BBS folder first.
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).  Nothing else: the game is a
+  module that runs inside the BBS.
+- Callers need ANSI or a RIPscrip terminal (DialComm, SyncTERM, RIPterm).
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALCNDY-v0.1.0-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALCNDY-v0.1.0.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Sugar Rush Hour".  The audit trail shows DIALCNDY LOADED at startup.
+
+PLAYING
+RIPscrip: click a candy, then the one next to it.
+ANSI: arrows move, SPACE picks up a candy, an arrow swaps it.
+H shows a move, L draws the screen again, Q ends the game.
+
+RIP OR ANSI?
+Callers whose BBS language ends in /RIP get RIPscrip at once.  Everybody
+else's terminal is asked and has 1.5 seconds to answer.  If the guess is
+wrong, press G on the title screen.
+
+SYSOP SETTINGS
+S on the title screen, or the SYSOP SETTINGS button.  Moves, colors, goals and
+speeds change at once, for everybody, also in running games.
+
+WHAT TO LOOK AT IN THIS TEST
+- Does the board draw completely, without missing or broken candies?
+- Do falling candies look smooth?  If not, try "Fall step" and
+  "Pictures a second".
+- What happens with two or three callers playing at the same time?
+
+FILES
+In C:\BBSV10:            DIALCNDY.DLL, DIALCNDY.MDF, DIALCNDY.MSG
+In C:\BBSV10\DIALCNDY:   DIALCNDY.TXT (this guide), DIALCNDY.RLN (release
+                         notes), DIALCNDY.SCO (top scores), DIALCNDY.CFG
+                         (settings)
+
+REMOVE IT
+Take the page out of the Menu Tree, shut the BBS down, then uninstall it in
+Settings > Apps (or delete the files above).
